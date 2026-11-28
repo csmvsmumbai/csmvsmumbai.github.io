@@ -1,2 +1,2 @@
-# github.io
-For public landing page
+# csmvsmumbai.github.io
+Landing page
